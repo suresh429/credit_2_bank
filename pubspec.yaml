@@ -1,0 +1,53 @@
+name: pay929
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  url_launcher: ^6.3.0
+
+  flutter_web_plugins:
+    sdk: flutter
+
+  gradient_card_art:
+    path: packages/gradient_card_art
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.14.1
+  flutter_lints: ^5.0.0
+
+# 🔥 FAVICON / APP ICON CONFIG (TOP LEVEL – VERY IMPORTANT)
+flutter_launcher_icons:
+  android: false
+  ios: false
+  web:
+    generate: true
+    image_path: assets/web_logo.png
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600

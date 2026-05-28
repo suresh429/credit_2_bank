@@ -1,0 +1,14 @@
+name: gradient_card_art
+description: Premium fintech-style gradient card art
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
